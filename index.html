@@ -837,6 +837,19 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
 .areas{background:repeating-linear-gradient(135deg,rgba(10,10,10,.045) 0 1px,transparent 1px 11px),var(--surface)}
 .card{background:linear-gradient(160deg,var(--surface) 55%,color-mix(in srgb,var(--ink) 5%,var(--surface)))}
 #proceso{background:repeating-radial-gradient(circle at 100% 0,transparent 0 27px,rgba(10,10,10,.06) 27px 28px),var(--bg)}
+
+/* Encabezado en celulares: nombre completo y matrícula dentro de la franja */
+@media (max-width:560px){
+  .nav{gap:8px}
+  .brand{gap:9px;min-width:0}
+  .brand>span:last-child{min-width:0}
+  .mono{width:40px;height:40px}
+  .brand b{font-size:.8rem;letter-spacing:.02em;text-wrap:balance}
+  .brand small{display:block;margin-top:3px;font-size:.56rem;letter-spacing:.08em;white-space:nowrap}
+  .nav-right{gap:8px;flex:none}
+  .icon-btn{width:36px;height:36px}
+}
+#sobre-mi .lead~p{margin:0 0 1em;max-width:65ch}
 </style>
 </head>
 <body class="splash-on">
@@ -942,6 +955,9 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
       <span class="eyebrow">Sobre mí</span>
       <h2>Dra. Malena Valdez Miranda</h2>
       <p class="lead">Abogada egresada de la Universidad Nacional de Córdoba, con ejercicio profesional en la ciudad de San Fernando del Valle de Catamarca. Mi práctica se enfoca en el derecho civil y comercial, brindando acompañamiento cercano, análisis preciso y soluciones jurídicas a medida.</p>
+      <p>Asesoro y represento a particulares, familias, emprendedores y empresas en contratos, derechos reales, daños y perjuicios, sociedades, cobro de deudas, familia y sucesiones.</p>
+      <p>En la primera consulta escucho tu situación en detalle y analizo la documentación disponible. Después te explico en lenguaje accesible qué camino conviene, cuáles son los plazos estimados y qué alcances tiene.</p>
+      <p>Llevo adelante cada gestión, extrajudicial o judicial, y te mantengo al tanto de cada avance. Busco que sepas siempre en qué estado está tu asunto y puedas decidir con información clara.</p>
       <ul class="facts">
         <li><b>Formación</b> Universidad Nacional de Córdoba</li>
         <li><b>Matrícula</b> N.º 3.632</li>
