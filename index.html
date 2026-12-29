@@ -837,6 +837,108 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
 .areas{background:repeating-linear-gradient(135deg,rgba(10,10,10,.045) 0 1px,transparent 1px 11px),var(--surface)}
 .card{background:linear-gradient(160deg,var(--surface) 55%,color-mix(in srgb,var(--ink) 5%,var(--surface)))}
 #proceso{background:repeating-radial-gradient(circle at 100% 0,transparent 0 27px,rgba(10,10,10,.06) 27px 28px),var(--bg)}
+/* Libro con listón */
+.portrait-book{aspect-ratio:1/1.25;max-width:320px;overflow:visible;margin-bottom:64px;padding:34px 24px 34px 54px;border:0;border-radius:8px 14px 14px 8px;
+background:
+repeating-linear-gradient(180deg,transparent 0 17%,#D6BE90 17% calc(17% + 2px),transparent calc(17% + 2px) calc(19% + 2px),#D6BE90 calc(19% + 2px) calc(19% + 4px),transparent calc(19% + 4px) 25%) 0 0/28px 100% no-repeat,
+linear-gradient(90deg,#08111B 0,#22344C 12px,#08111B 28px,#03080E 31px,#2A3D57 35px,transparent 44px),
+linear-gradient(225deg,#D6BE90 0 22px,transparent 23px),
+linear-gradient(315deg,#D6BE90 0 22px,transparent 23px),
+radial-gradient(ellipse 80% 70% at 58% 32%,#203349,#0D1925 100%);
+box-shadow:inset 0 1px 0 rgba(255,255,255,.18),3px 2px 0 #FBF8F1,4px 3px 0 #CDBF9F,6px 5px 0 #FBF8F1,7px 6px 0 #CDBF9F,9px 8px 0 #FBF8F1,10px 9px 0 #CDBF9F,13px 12px 0 #0D1925,4px 34px 40px -16px rgba(13,25,37,.55)}
+.portrait-book::before{inset:16px 18px 16px 46px;border:3px double #B78F53;border-radius:4px}
+.portrait-book::after{content:"";position:absolute;top:calc(100% + 5px);right:52px;width:26px;height:58px;background:linear-gradient(90deg,#8A6328,#E3C47E 48%,#A57A38);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 14px),0 100%)}
+.portrait-book img{border-radius:inherit}
+.portrait-book .bz path{stroke:#D6BE90}
+.portrait-book .book-fallback-sub{color:#FBF8F1}
+.mono{background:#0D1925;border:1px solid #B78F53}
+.mono .bz path{stroke:#D6BE90}
+/* Libro blanco */
+.portrait-book{background:
+repeating-linear-gradient(180deg,transparent 0 17%,#B78F53 17% calc(17% + 2px),transparent calc(17% + 2px) calc(19% + 2px),#B78F53 calc(19% + 2px) calc(19% + 4px),transparent calc(19% + 4px) 25%) 0 0/28px 100% no-repeat,
+linear-gradient(90deg,#DDDDDD 0,#FFFFFF 12px,#E6E6E6 28px,#C9C9C9 31px,#FFFFFF 35px,transparent 44px),
+linear-gradient(225deg,#B78F53 0 22px,transparent 23px),
+linear-gradient(315deg,#B78F53 0 22px,transparent 23px),
+radial-gradient(ellipse 80% 70% at 58% 32%,#FFFFFF,#F4F4F4 100%);
+box-shadow:inset 0 0 0 1px #DADADA,3px 2px 0 #FFFFFF,4px 3px 0 #B78F53,6px 5px 0 #FFFFFF,7px 6px 0 #B78F53,9px 8px 0 #FFFFFF,10px 9px 0 #B78F53,13px 12px 0 #E2E2E2,4px 34px 40px -16px rgba(0,0,0,.3)}
+.portrait-book .bz path{stroke:#0D1925}
+.portrait-book .book-fallback-name,.portrait-book .book-fallback-sub{color:#0D1925}
+.portrait-book .book-fallback{gap:9px}
+.portrait-book .book-fallback svg{width:min(150px,62%)}
+.portrait-book .book-fallback-name{font-family:var(--serif);font-size:1.45rem;line-height:1.1}
+.bk-small{font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:#4A5561}
+.bk-area{font-family:var(--serif);font-style:italic;font-size:1rem;color:#8A6328;padding:6px 0;border-block:1px solid #B78F53}
+.faq{padding:64px 20px}
+.faq-in{max-width:760px;margin:0 auto}
+.faq h2{margin-bottom:24px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;margin-bottom:12px;padding:0 18px}
+.faq summary{cursor:pointer;padding:16px 0;font-weight:600}
+.faq p{padding-bottom:16px;color:var(--muted)}
+#sobre-mi .lead+.lead{margin-top:12px}
+/* Celular en horizontal */
+@media (orientation:landscape) and (max-height:520px){
+html{scroll-padding-top:66px}
+.nav{height:58px}
+header nav ul{max-height:calc(100dvh - 60px);overflow-y:auto}
+.wrap{padding-inline:max(24px,env(safe-area-inset-left),env(safe-area-inset-right))}
+.hero{padding-block:28px;min-height:0}
+.hero h1{font-size:2.1rem}
+.hero p{max-width:72ch;margin-bottom:20px;font-size:1rem}
+.stats{margin-top:24px;padding:16px}
+section,.faq{padding-block:40px}
+.about{grid-template-columns:270px minmax(0,1fr);gap:40px;align-items:start}
+.portrait-book{max-width:255px;padding:26px 20px 26px 44px;margin-bottom:64px}
+.portrait-book .book-fallback-sub,.portrait-book .bk-small{font-size:.52rem;letter-spacing:.08em}
+.portrait-book .bk-area{font-size:.85rem}
+.portrait-book .book-fallback{gap:6px}
+.portrait-book .book-fallback svg{width:90px}
+.portrait-book .book-fallback-name{font-size:1rem;letter-spacing:.02em}
+.portrait-book::after{right:36px}
+.wa{width:46px;height:46px;bottom:calc(12px + env(safe-area-inset-bottom));right:max(12px,env(safe-area-inset-right))}
+.splash{padding:20px}
+.sp-logo-wrap{width:110px;margin-bottom:4px}
+.sp-name{font-size:1.7rem}
+.sp-role{margin-top:6px}
+.sp-rule{margin:8px 0}
+.sp-bar{margin-top:10px}
+.splash-skip{margin-top:4px}
+}
+.mono .bz path{stroke-width:5}
+/* La franja azul siempre contiene nombre y matrícula */
+.nav{height:auto;min-height:78px;padding-block:8px}
+.brand{min-width:0}
+.brand b,.brand small{display:block;line-height:1.3}
+@media(max-width:560px){.brand b{font-size:clamp(.68rem,3.4vw,.82rem);letter-spacing:0}.brand small{font-size:.56rem}.brand .mono{flex-shrink:0;width:42px;height:42px}}
+@media(orientation:landscape) and (max-height:520px){.nav{min-height:58px;padding-block:4px}}
+/* Botones del encabezado */
+header .icon-btn{width:42px;height:42px;border-radius:50%;border:1px solid rgba(214,190,144,.45);background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.01));box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 6px 14px -8px rgba(0,0,0,.6);color:#D6BE90;transition:background .25s,border-color .25s,transform .15s}
+header .icon-btn:hover{border-color:#D6BE90;background:rgba(214,190,144,.14)}
+header .icon-btn:active{transform:scale(.92)}
+header .icon-btn:focus-visible{outline:2px solid #D6BE90;outline-offset:3px}
+#themeBtn svg{width:19px;height:19px;stroke-width:1.5;stroke-linecap:round;transition:transform .4s}
+#themeBtn:active svg{transform:rotate(60deg)}
+.burger{place-content:center;justify-items:end;gap:5px}
+.burger span{display:block;width:18px;height:1.5px;border-radius:2px;background:currentColor;transition:transform .3s,opacity .2s,width .3s}
+.burger span:nth-child(2){width:12px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* Opción 1: cápsula sol/luna y menú de 3 líneas */
+.theme-pill{display:flex;padding:3px;border-radius:40px;border:1px solid rgba(214,190,144,.45);background:rgba(255,255,255,.05);color:#D6BE90;cursor:pointer}
+.theme-pill span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;transition:background .3s,color .3s}
+.theme-pill svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.theme-pill:focus-visible{outline:2px solid #D6BE90;outline-offset:3px}
+.theme-pill .t-sun,:root[data-theme="dark"] .theme-pill .t-moon{background:#D6BE90;color:#0D1925}
+:root[data-theme="dark"] .theme-pill .t-sun{background:none;color:#D6BE90}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .theme-pill .t-moon{background:#D6BE90;color:#0D1925}:root:not([data-theme="light"]) .theme-pill .t-sun{background:none;color:#D6BE90}}
+header .icon-btn.burger{border:0;background:none;box-shadow:none;justify-items:center}
+.burger span,.burger span:nth-child(2){width:22px;height:2px}
+@media(max-width:420px){.theme-pill{padding:2px}.theme-pill span{width:28px;height:28px}.theme-pill svg{width:16px;height:16px}.nav{gap:6px}.brand{gap:8px}.brand b{font-size:.7rem;white-space:nowrap}.brand small{font-size:.5rem;letter-spacing:.08em;white-space:nowrap}header .icon-btn.burger{width:32px}.brand .mono{width:36px;height:36px}}
+/* Encabezado prolijo en celular */
+.br-m{display:none}
+.brand>span{min-width:0}
+.nav .theme-pill,.nav .burger{flex-shrink:0}
+@media(max-width:560px){.br-m{display:inline}.nav{gap:10px}.brand{flex:1;min-width:0;gap:9px}.brand b{white-space:normal;font-size:.78rem;line-height:1.25}.brand small{white-space:normal;font-size:.52rem;margin-top:3px}}
 </style>
 </head>
 <body class="splash-on">
@@ -885,7 +987,7 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
       <span class="mono" aria-hidden="true">
         <svg class="emblem" viewBox="0 0 1314 1106" data-emblem><use href="#emblema-libro"/></svg>
       </span>
-      <span><b>Dra. Malena Valdez Miranda</b><small>Abogada · Mat. 3.632</small></span>
+      <span><b>Dra. Malena <br class="br-m">Valdez Miranda</b><small>Abogada · Mat. 3.632</small></span>
     </a>
     <div class="nav-right">
       <nav id="menu" aria-label="Navegación principal">
@@ -897,10 +999,10 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
           <li><a href="#contacto">Contacto</a></li>
         </ul>
       </nav>
-      <button class="icon-btn" id="themeBtn" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema claro / oscuro">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      <button type="button" class="theme-pill" id="themeBtn" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema claro / oscuro">
+        <span class="t-sun" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></span><span class="t-moon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></span>
       </button>
-      <button class="icon-btn burger" id="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <button class="icon-btn burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -933,8 +1035,12 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
     <div class="portrait-book rv" id="portraitBox">
       <img src="perfil.jpg" alt="Dra. Malena Valdez Miranda" onerror="this.closest('#portraitBox').classList.add('no-photo')">
       <div class="book-fallback" aria-hidden="true">
+        <div class="bk-small">Estudio Jurídico</div>
         <svg class="emblem" viewBox="0 0 1314 1106" data-emblem><use href="#emblema-libro"/></svg>
+        <div class="book-fallback-name">Dra. Malena Valdez Miranda</div>
         <div class="book-fallback-sub">Abogada · Mat. 3.632</div>
+        <div class="bk-area">Derecho Civil &amp; Comercial</div>
+        <div class="bk-small">San Fernando del Valle<br>de Catamarca</div>
       </div>
     </div>
 
@@ -942,6 +1048,8 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
       <span class="eyebrow">Sobre mí</span>
       <h2>Dra. Malena Valdez Miranda</h2>
       <p class="lead">Abogada egresada de la Universidad Nacional de Córdoba, con ejercicio profesional en la ciudad de San Fernando del Valle de Catamarca. Mi práctica se enfoca en el derecho civil y comercial, brindando acompañamiento cercano, análisis preciso y soluciones jurídicas a medida.</p>
+<p class="lead">Entiendo que una consulta legal suele llegar en un momento de dudas o preocupación. Por eso busco explicar cada paso con palabras simples, para que sepas dónde estás parado, qué opciones tenés y qué puede implicar cada una antes de decidir.</p>
+<p class="lead">Acompaño a particulares, familias, emprendedores y empresas, tanto para prevenir conflictos (revisando un contrato antes de firmarlo) como para resolverlos, por vía extrajudicial o judicial.</p>
       <ul class="facts">
         <li><b>Formación</b> Universidad Nacional de Córdoba</li>
         <li><b>Matrícula</b> N.º 3.632</li>
@@ -985,7 +1093,7 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
         <div>
           <div class="card-ico"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
           <h3>Contratos</h3>
-          <p>Redacción, revisión, negociación e incumplimientos de contratos civiles y comerciales.</p>
+          <p>Redacción, revisión, negociación e incumplimientos de contratos civiles y comerciales.</p><p>Conviene consultar antes de firmar: una cláusula clara puede evitar un conflicto.</p>
         </div>
         <button class="card-cta" type="button" data-area="Contratos">Consultar por esta área →</button>
       </article>
@@ -994,7 +1102,7 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
         <div>
           <div class="card-ico"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
           <h3>Derechos reales</h3>
-          <p>Propiedad, posesión, usucapión, boletos de compraventa, escrituras y conflictos inmobiliarios.</p>
+          <p>Propiedad, posesión, usucapión, boletos de compraventa, escrituras y conflictos inmobiliarios.</p><p>Se revisan títulos, documentación y antecedentes para definir cómo regularizar o defender tu derecho.</p>
         </div>
         <button class="card-cta" type="button" data-area="Derechos reales / inmuebles">Consultar por esta área →</button>
       </article>
@@ -1003,7 +1111,7 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
         <div>
           <div class="card-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="3" x2="12" y2="21"/><path d="M5 7h14"/><path d="M5 7l-2 6h4l-2-6z"/><path d="M19 7l-2 6h4l-2-6z"/><line x1="8" y1="21" x2="16" y2="21"/></svg></div>
           <h3>Daños y perjuicios</h3>
-          <p>Reclamos por responsabilidad civil contractual y extracontractual y reparación integral de daños.</p>
+          <p>Reclamos por responsabilidad civil contractual y extracontractual y reparación integral de daños.</p><p>Guardá fotos, comprobantes, presupuestos y certificados: ayudan a acreditar el reclamo.</p>
         </div>
         <button class="card-cta" type="button" data-area="Daños y perjuicios">Consultar por esta área →</button>
       </article>
@@ -1012,7 +1120,7 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
         <div>
           <div class="card-ico"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></div>
           <h3>Sociedades y comercio</h3>
-          <p>Constitución de sociedades, acuerdos entre socios y asesoramiento preventivo a emprendedores y empresas.</p>
+          <p>Constitución de sociedades, acuerdos entre socios y asesoramiento preventivo a emprendedores y empresas.</p><p>Acordar las reglas desde el inicio protege el proyecto y la relación entre socios.</p>
         </div>
         <button class="card-cta" type="button" data-area="Sociedades y comercio">Consultar por esta área →</button>
       </article>
@@ -1021,7 +1129,7 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
         <div>
           <div class="card-ico"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
           <h3>Cobro de deudas</h3>
-          <p>Intimaciones, acuerdos de pago, ejecuciones y gestión de cobranzas judiciales y extrajudiciales.</p>
+          <p>Intimaciones, acuerdos de pago, ejecuciones y gestión de cobranzas judiciales y extrajudiciales.</p><p>Acercá pagarés, facturas, recibos o mensajes. Los plazos para reclamar son limitados.</p>
         </div>
         <button class="card-cta" type="button" data-area="Cobro de deudas">Consultar por esta área →</button>
       </article>
@@ -1030,7 +1138,7 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
         <div>
           <div class="card-ico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
           <h3>Familia y sucesiones</h3>
-          <p>Acompañamiento cercano en declaratorias de herederos, trámites sucesorios y cuestiones familiares.</p>
+          <p>Acompañamiento cercano en declaratorias de herederos, trámites sucesorios y cuestiones familiares.</p><p>Se te orienta sobre la documentación necesaria y el orden de cada trámite.</p>
         </div>
         <button class="card-cta" type="button" data-area="Familia y sucesiones">Consultar por esta área →</button>
       </article>
@@ -1045,18 +1153,29 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
     <div class="steps">
       <div class="step rv">
         <h3>Consulta inicial</h3>
-        <p>Escucho tu situación en detalle y analizo la documentación disponible para evaluar las alternativas reales.</p>
+        <p>Escucho tu situación en detalle y analizo la documentación disponible para evaluar las alternativas reales.</p><p>Traé la documentación que tengas y anotá fechas y dudas importantes.</p>
       </div>
       <div class="step rv">
         <h3>Estrategia clara</h3>
-        <p>Te explico en lenguaje accesible cuál es el camino más conveniente, los plazos estimados y sus alcances.</p>
+        <p>Te explico en lenguaje accesible cuál es el camino más conveniente, los plazos estimados y sus alcances.</p><p>Antes de avanzar, conversamos sobre alternativas, riesgos, plazos y costos.</p>
       </div>
       <div class="step rv">
         <h3>Acción y seguimiento</h3>
-        <p>Llevo adelante la gestión extrajudicial o judicial manteniéndote informado sobre cada avance del expediente.</p>
+        <p>Llevo adelante la gestión extrajudicial o judicial manteniéndote informado sobre cada avance del expediente.</p><p>Podés consultar el estado de tu asunto en cada etapa.</p>
       </div>
     </div>
   </div>
+</section>
+
+<section id="preguntas" class="faq">
+<div class="faq-in">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Qué llevo a la primera consulta?</summary><p>Tu DNI, contratos, recibos, cartas documento, notificaciones y cualquier mensaje o foto relacionada.</p></details>
+<details><summary>¿Puedo consultar de forma virtual?</summary><p>Sí. Podés coordinar por videollamada o teléfono, o de manera presencial en Catamarca capital con turno previo.</p></details>
+<details><summary>Recibí una carta documento o una notificación, ¿qué hago?</summary><p>No la dejes pasar: muchas tienen plazos breves. Consultá cuanto antes y evitá responder sin asesoramiento.</p></details>
+<details><summary>¿Cuánto demora un trámite?</summary><p>Depende del tipo de asunto, la documentación y la vía elegida. En la consulta se te da una orientación.</p></details>
+<details><summary>¿Lo que cuento es confidencial?</summary><p>Sí. La información de tu consulta se trata bajo secreto profesional.</p></details>
+</div>
 </section>
 
 <section class="contact" id="contacto">
@@ -1175,12 +1294,10 @@ h2::after{content:"";display:block;width:72px;height:3px;margin-top:14px;backgro
   burger.addEventListener("click", function(){
     var o = menu.classList.toggle("open");
     burger.setAttribute("aria-expanded", o);
-    burger.textContent = o ? "✕" : "☰";
   });
   menu.addEventListener("click", function(e){
     if (e.target.tagName === "A") {
       menu.classList.remove("open");
-      burger.textContent = "☰";
       burger.setAttribute("aria-expanded", "false");
     }
   });
