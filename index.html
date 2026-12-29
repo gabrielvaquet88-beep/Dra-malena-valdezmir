@@ -939,6 +939,11 @@ header .icon-btn.burger{border:0;background:none;box-shadow:none;justify-items:c
 .brand>span{min-width:0}
 .nav .theme-pill,.nav .burger{flex-shrink:0}
 @media(max-width:560px){.br-m{display:inline}.nav{gap:10px}.brand{flex:1;min-width:0;gap:9px}.brand b{white-space:normal;font-size:.78rem;line-height:1.25}.brand small{white-space:normal;font-size:.52rem;margin-top:3px}}
+/* Sobre mí: foto de fondo nítida y texto reforzado */
+#sobre-mi::before{opacity:.72;filter:contrast(1.12) saturate(1.05)}
+#sobre-mi::after{display:block;background:color-mix(in srgb,var(--surface) 38%,transparent)}
+#sobre-mi .about p,#sobre-mi .about .lead,#sobre-mi .facts li,#sobre-mi .facts li *{color:var(--ink);font-weight:600}
+#sobre-mi .about>:last-child{text-shadow:0 0 3px var(--surface),0 0 6px var(--surface),0 0 10px var(--surface),0 0 16px var(--surface)}
 </style>
 </head>
 <body class="splash-on">
